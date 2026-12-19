@@ -1,0 +1,11 @@
+# Raw downloads are rebuilt by etl/build_data.py
+data/raw/
+# Never commit secrets or client data
+.env
+*.env
+data/client/
+data/private/
+# Local tooling
+node_modules/
+__pycache__/
+.DS_Store
